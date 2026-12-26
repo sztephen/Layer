@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.png" alt="Layer app icon" width="96">
+  <img src="https://cdn.jsdelivr.net/gh/sztephen/Layer@7663fd020a44cac528b6e877a737ad6788e359fe/docs/icon.png" alt="Layer app icon" width="96">
 </p>
 <h1 align="center">Layer</h1>
 <p align="center">One frosted note that lives on your Mac desktop.</p>
@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/morning.png" width="49%" alt="Layer in light mode with a Sunday morning plan over a sunrise">
-  <img src="docs/screenshots/night.png" width="49%" alt="Layer in dark mode with a night photography reminder over a moonlit ridge">
+  <img src="https://cdn.jsdelivr.net/gh/sztephen/Layer@7663fd020a44cac528b6e877a737ad6788e359fe/docs/screenshots/morning.png" width="49%" alt="Layer in light mode with a Sunday morning plan over a sunrise">
+  <img src="https://cdn.jsdelivr.net/gh/sztephen/Layer@7663fd020a44cac528b6e877a737ad6788e359fe/docs/screenshots/night.png" width="49%" alt="Layer in dark mode with a night photography reminder over a moonlit ridge">
 </p>
 
 Click anywhere in the note and type. Layer saves each change on your Mac and remembers where you left the note, even after a restart.
